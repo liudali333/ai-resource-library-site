@@ -36,3 +36,12 @@
 本仓库只包含公开网站文件，不包含插件源码、插件安装包或授权凭据。
 
 反馈邮箱：1120374193@qq.com
+
+## 联系 / 加入 AI 群
+
+欢迎交流 AI 工具、Agent、ComfyUI 与自动化实践，分享学习资源。
+
+| 联系作者 | 加入 AI 交流学习群 |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/liudali333/liudali333/main/images/wechat-qr.png" width="160" alt="Daly个人微信二维码"> | <img src="https://raw.githubusercontent.com/liudali333/liudali333/main/images/group-wechat-qr.png" width="160" alt="AI交流学习微信群二维码"> |
+| 添加微信请备注「github」 | 扫码进群；若群二维码失效，可添加作者微信咨询 |
