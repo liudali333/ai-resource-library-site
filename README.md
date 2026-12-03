@@ -64,6 +64,10 @@
 
 有建议或使用问题，欢迎联系：**1120374193@qq.com**
 
+微信扫码联系：
+
+<img src="assets/wechat-qr.png" alt="微信联系二维码" width="220">
+
 ---
 
 <div align="center"><sub>本仓库仅包含公开网站文件，不包含插件源码、安装包或授权凭据。</sub></div>
